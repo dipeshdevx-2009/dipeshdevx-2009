@@ -1,6 +1,6 @@
 <!-- PROFILE HEADER -->
 <h1 align="center">Hi 👋, I'm Dipesh</h1>
-<h3 align="center">Web Developer | BCA Student</h3>
+<h3 align="center">BCA Student</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Web+Developer+in+Progress;HTML+%7C+CSS+%7C+JavaScript" />
@@ -15,8 +15,6 @@
 ## 🌐 About Me
 - 🎓 BCA Student with a strong focus on **Web Development**
 - 🌱 Learning and building with **HTML, CSS, JavaScript**
-- 🎨 Passionate about **clean UI & responsive design**
-- 🚀 Goal: Become a **Professional Web Developer**
 
 ---
 
@@ -28,13 +26,6 @@
 
 ---
 
-## 🎯 What I’m Working On
-- ✔️ Improving frontend fundamentals
-- ✔️ Writing clean, maintainable code
-- ✔️ Creating real-world web projects
-- ✔️ Growing consistently on GitHub
-
----
 
 ## 🌍 Connect With Me
 <p align="center">
